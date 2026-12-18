@@ -1,0 +1,6 @@
+# The historical control has mixed line endings. Its hash covers the raw bytes.
+experiments/orchestrator/control/** -text whitespace=cr-at-eol
+experiments/orchestrator/design-portability.patch -text
+experiments/orchestrator/treatment/** -text whitespace=cr-at-eol
+experiments/orchestrator/shared/** -text whitespace=cr-at-eol
+experiments/orchestrator/legacy-sources/goal-oriented-design/** -text whitespace=cr-at-eol

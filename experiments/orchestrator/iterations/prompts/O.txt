@@ -1,0 +1,1 @@
+I can't find our old gallery cache-buster setting. We serve the app under /library/. What relative-to-origin path, including the query, would the gallery page request for its manifest with that base, and which checked-in value changes that URL? Please point me to the actual call chain. Don't modify anything or use the network.

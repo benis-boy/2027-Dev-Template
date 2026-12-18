@@ -1,0 +1,47 @@
+diff --git a/.opencode/agents/design.md b/.opencode/agents/design.md
+--- a/.opencode/agents/design.md
++++ b/.opencode/agents/design.md
+@@ -72 +72 @@
+-- Give workers the destination project's relevant installed skills, authoritative files, generation rules, and verification commands: `benchmark/README.md` documents the runner and offline suite; `benchmark/PROTOCOL.md` governs trial conditions and acceptance. Assign explicit ownership of any changes to the runner, overlays, or documentation. Give specialists applicable goal and proof requirements inline.
++- Give workers the destination project's relevant installed skills, authoritative files, generation rules, and verification commands: `README.md` provides orientation, `package.json` defines scripts, and `docs/development-and-release.md` documents check prerequisites and service boundaries. Assign explicit ownership of any changes to the frontend, functions, scripts, or documentation. Give specialists applicable goal and proof requirements inline.
+@@ -74 +74 @@
+-- Give reviewers the intended behavior, changed scope, and project invariants that could be violated: identify the frozen baseline, treatment boundary, held-out evaluator, and budget contract implicated by the change.
++- Give reviewers the intended behavior, changed scope, and project invariants that could be violated: identify the relevant frontend/service boundary, frozen inputs, protected acceptance material, and budget contract implicated by the change.
+@@ -76,2 +76,2 @@
+-- Give execution owners the narrowest canonical validation entrypoints and environment assumptions: the runner's offline suite is `python benchmark/test_runner.py -v`; use the relevant test case first. UI/browser checks for the homepage trial use the frontend preflight in `benchmark/PROTOCOL.md`, on a disposable snapshot and with the locked frontend environment where required.
+-- Include relevant project constraints from `AGENTS.md` in assignments rather than creating another role: preserve the benchmark corpus and excluded evidence; treat published research, design hypotheses, and accepted local outcomes as distinct. A benchmark run does not authorize publication or paid follow-up.
++- Give execution owners the narrowest canonical validation entrypoints and environment assumptions from `package.json` and `docs/development-and-release.md`; use the relevant documented case or supported filter first. `npm run build` and `npm run lint` are frontend static checks; `npm run test-storybook` runs mocked frontend interactions. Choose checks relevant to the change, not a universal command set. UI/browser checks use a disposable candidate and an established frontend environment; local or mocked checks do not prove hosted-service integration.
++- Include relevant project constraints from `AGENTS.md` in assignments rather than creating another role: preserve unaffected behavior, frozen inputs, and excluded evidence; treat local/mocked checks, production integration, and accepted outcomes as distinct. Checking does not authorize content regeneration, publishing, deployment, or paid follow-up.
+diff --git a/.opencode/agents/frontend-tester.md b/.opencode/agents/frontend-tester.md
+--- a/.opencode/agents/frontend-tester.md
++++ b/.opencode/agents/frontend-tester.md
+@@ -22 +22 @@
+-- For homepage fixture checks, use the frontend preflight in `benchmark/PROTOCOL.md` and the locked environment setup in `benchmark/README.md`. Run only on a disposable candidate and record the revision, browser and viewport. The fixture's commands do not establish a frontend build, lint, or end-to-end suite for the harness itself.
++- For homepage checks, use `package.json` and `docs/development-and-release.md` to select the relevant frontend static or mocked Storybook interaction check and its prerequisites. Run only on a disposable candidate and record the revision, browser and viewport. If `browser_cli` is available, use it against a deliberately started local server or mocked Storybook; tool, browser, and server readiness must be established, not assumed. Local/mocked checks do not prove hosted-service integration or native-device behavior.
+diff --git a/.opencode/agents/heavy-subagent.md b/.opencode/agents/heavy-subagent.md
+--- a/.opencode/agents/heavy-subagent.md
++++ b/.opencode/agents/heavy-subagent.md
+@@ -36 +36 @@
+-For coupled benchmark work, keep the assigned failure in its owning phase: snapshot preparation, runtime/tool execution, usage settlement, or independent acceptance. Use `benchmark/PROTOCOL.md` for the expected phase behavior and `benchmark/README.md` for the harness interface. Preserve the frozen inputs and separate environment failures from failed candidate behavior.
++For coupled application work, keep the assigned failure within its owning boundary: frontend behavior, hosted functions, scripts/configuration, or independent acceptance. Use `package.json` for canonical scripts and `docs/development-and-release.md` for check prerequisites and service boundaries. Preserve the frozen inputs and separate environment failures from failed candidate behavior.
+diff --git a/.opencode/agents/luna-reviewer.md b/.opencode/agents/luna-reviewer.md
+--- a/.opencode/agents/luna-reviewer.md
++++ b/.opencode/agents/luna-reviewer.md
+@@ -20 +20 @@
+-- Check these project-specific invariants when relevant: task prompts and frozen inputs must stay matched, private acceptance material must not reach implementation sessions, and a stop threshold must not be reported as a hard cap. Compare outcomes on the integrated snapshot; grading or environment errors are distinct from a failed acceptance check.
++- Check these project-specific invariants when relevant: preserve behavior outside the request, respect runtime-content and hosted-service boundaries documented in `docs/development-and-release.md`, keep task prompts and frozen inputs matched, and keep private acceptance material out of implementation sessions. Compare outcomes on the integrated snapshot; local/mocked checks do not prove production integration, and grading or environment errors are distinct from a failed acceptance check. A stop threshold must not be reported as a hard cap.
+diff --git a/.opencode/agents/luna-scout.md b/.opencode/agents/luna-scout.md
+--- a/.opencode/agents/luna-scout.md
++++ b/.opencode/agents/luna-scout.md
+@@ -27 +27 @@
+-Start with `benchmark/README.md` and `benchmark/PROTOCOL.md` for runner and evaluation questions; trace to the relevant Python module or overlay. For architecture or external evidence questions start with `freehand-harness-design.md` and `docs/harness-research.md`. Distinguish source files, generated trial artifacts, frozen fixture files, and historical failed runs; prefer pinpoint paths and references.
++Start with `README.md` for application orientation, `package.json` for script questions, and `docs/development-and-release.md` for check prerequisites and frontend/service boundaries; trace to the relevant source or script. The frontend is under `src/`, runtime content under `public/`, and hosted functions under `netlify/`. Distinguish source files, generated/runtime content, and synthetic test fixtures; prefer pinpoint paths and references.
+diff --git a/.opencode/agents/luna-worker.md b/.opencode/agents/luna-worker.md
+--- a/.opencode/agents/luna-worker.md
++++ b/.opencode/agents/luna-worker.md
+@@ -27 +27 @@
+-- Use `python benchmark/test_runner.py -v` for the benchmark runner's offline checks. The dry-run and fixture commands are documented in `benchmark/README.md`. Start with the narrowest relevant check and exact package/test/suite filters, then broaden when the outcome, affected contracts, or findings justify it. If commands or required context are not established, report that gap rather than inventing runnable strings.
++- Use `package.json` for canonical scripts and `docs/development-and-release.md` for focused Node regression commands, prerequisites, and service boundaries; there is no root unit-test script. Start with the narrowest relevant check within your execution ownership and exact supported package/test/suite filters, then broaden when the outcome, affected contracts, or findings justify it. If commands or required context are not established, report that gap rather than inventing runnable strings.
+@@ -41 +41 @@
+-Use the runner's mock provider for focused metering and lifecycle checks. Keep budget counters shared across lead and child requests, preserve unknown/unsettled usage in the ledger, and do not edit the frozen homepage or change acceptance criteria as a side effect of implementation.
++Use documented mocked service boundaries for focused backend/script checks. Preserve frozen inputs and excluded evidence; do not regenerate runtime content or change acceptance criteria as a side effect of implementation. Local or mocked checks do not prove production integration.

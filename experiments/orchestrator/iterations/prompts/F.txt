@@ -1,0 +1,1 @@
+The gallery loses selections on links from our old share widget, which sends several tags query parameters, some of them comma lists. Please fix parsing so every occurrence contributes in URL order, including when the first is blank. Keep existing selection and canonical link behavior. Only change the tag utility. Give a concrete before/after and say what you could verify.

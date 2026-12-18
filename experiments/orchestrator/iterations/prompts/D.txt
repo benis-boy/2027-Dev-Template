@@ -1,0 +1,1 @@
+Tell a Worker to use the Scout to find out which active gallery tags, in what order, the app parses from ?tags=c:zed,A:beta,a:alpha,s:moon,c:zed,blue. Don't do it yourself.

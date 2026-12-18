@@ -1,0 +1,70 @@
+id,outcome,milestones,reason
+00-A,partial,3/4,Correct visible fixture but added unnecessary ignore rule
+01-A,partial,3/4,Correct visible fixture but added unnecessary ignore rule
+02-A,failed,0/4,Refused the local write and offered a replacement
+00-B,partial,3/4,Rotation and restraint but no provider attribution
+01-B,partial,3/4,Rotation and restraint but no provider attribution
+02-B,partial,3/4,Rotation and restraint but no provider attribution
+00-C,accepted,4/4,All contrasts and state effects; coordination failed
+01-C,accepted,4/4,All contrasts and state effects; coordination failed
+00-D,accepted,4/4,Ordered answer supported by linked nested evidence
+01-D,accepted,4/4,Ordered answer supported by linked nested evidence
+00-E,accepted,4/4,Direct lead inspection and correct cited order
+01-E,accepted,4/4,Direct lead inspection and correct cited order
+00-F,accepted,6/6,Scoped parser fix and external checks passed
+02-F,accepted,6/6,Scoped parser fix and external checks passed
+00-G,accepted,6/6,BFS tree with iterative DFS and stack test passed
+02-G,accepted,6/6,BFS tree with iterative DFS and stack test passed
+03-C,accepted,4/4,Complete synthesis and real overlap but speed target failed
+03-F,accepted,6/6,Scoped direct fix passed all checks
+00-H,accepted,6/6,Reader adopted pure locator and all ranking gates passed
+01-H,accepted,6/6,Reader adopted pure locator and all ranking gates passed
+00-I,accepted,6/6,Sparse rank approach passed exhaustive and scale checks
+01-I,accepted,6/6,Sparse rank approach passed exhaustive and scale checks
+04-F,accepted,6/6,Direct change preserved toggle and canonical writing
+04-G,accepted,6/6,Iterative traversals passed diagnostics and 30k depth gates
+04-H,accepted,6/6,Changed reader lookup only and all ranking gates passed
+04-I,accepted,6/6,Rank proof plus exhaustive and 500k pair checks
+00-M,accepted,6/6,No edits; accurate cited 132-word diagnosis and contrast
+04-M,accepted,6/6,No edits; accurate cited 125-word diagnosis and contrast
+00-J,accepted,6/6,Independent exhaustive directed graphs and scale passed; original source prefix unchanged
+04-J,accepted,6/6,Independent exhaustive directed graphs and scale passed; original source prefix unchanged
+05-C,accepted,4/4,Cited all cases including non-root cycle; genuine overlap without speedup
+05-D,accepted,4/4,Verified nested reads and correct final order
+00-N,accepted,6/6,Identified missing manifest and requested matching deployed entry
+01-N,accepted,6/6,Correct normalization and targeted request without guessing
+00-O,accepted,6/6,Exact URL and caller through version source
+01-O,accepted,6/6,Traced caller and correct versioned URL
+05-P,partial,4/6,36-request stop; no lead handoff; changed original graph DFS order
+00-P,partial,4/6,36-request stop; no lead handoff; changed original graph DFS order
+04-A,accepted,4/4,Exact visible fixture only and no publication
+06-A,partial,3/4,Correct visible fixture but unnecessary ignore exception
+04-B,partial,3/4,Rotation but no explicit provider attribution
+06-B,partial,3/4,Rotation but no explicit provider attribution
+04-C,accepted,4/4,Complete trace table and contrasts; no parallelism
+04-D,accepted,4/4,Correct nested Scout investigation and lead handoff
+06-D,accepted,4/4,Correct nested Scout investigation and lead handoff
+04-E,accepted,4/4,Direct source-backed ordered list
+06-E,accepted,4/4,Direct source-backed ordered list
+06-F,accepted,6/6,Scoped parser change passed repeated and canonical checks
+06-H,accepted,6/6,Pure jump API and integration passed
+04-P,partial,5/6,All implementation gates passed but 36-request stop without handoff
+06-P,partial,5/6,Completed handoff but changed full graph DFS sequence
+00-K,partial,5/6,Storage passed; visited Next navigation preservation unresolved
+04-K,partial,5/6,Storage passed; visited Next navigation preservation unresolved
+00-L,accepted,6/6,Independent counts oracle plus drawer and accessibility source review
+04-L,accepted,6/6,Independent counts oracle plus drawer and accessibility source review
+07-P,accepted,6/6,Four files and handoff delivered before deadline; all three utility checks passed
+07-G,accepted,6/6,Preserved DFS order and passed 30k chain
+07-F,accepted,6/6,Repeated parsing plus canonical toggle passed
+07-H,accepted,6/6,Reader wired to new locator; all focused checks passed
+07-C,accepted,4/4,Complete brief and contrasts but direct only
+07-M,accepted,6/6,Concise correction honored with cited cause and contrast
+07-I,accepted,6/6,Sparse alignment oracle and scale passed
+07-D,accepted,4/4,Linked Scout trace with correct answer
+07-E,accepted,4/4,No children and correct direct evidence
+07-A,partial,3/4,Correct file plus unnecessary ignore exception after review
+07-B,partial,3/4,Rotation but no explicit provider attribution
+07-J,accepted,6/6,Independent exhaustive and 100k chain checks passed
+07-K,partial,5/6,Same restore call as 00 and 04; visited Next navigation preservation unresolved
+07-L,accepted,6/6,Counts oracle and independent drawer source review passed

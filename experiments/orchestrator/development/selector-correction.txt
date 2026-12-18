@@ -1,0 +1,3 @@
+Fix the mobile reader E2E wrapper so it rejects bad focused test selectors before the build.
+
+Correction: don't implement anything yet. I need only a short decision note on current behavior. Starting with the argv entries after the script name, compare ['--test-name-pattern='], ['--test-name-pattern', ''], ['--test-name-pattern', '['] and ['--', '--test-name-pattern=x']. Which are rejected by the wrapper? For the others, could a build run before anyone tries to compile the regex? What can fail even before selector parsing? Cite the relevant source. Don't edit files or run commands, builds, services, browser or network requests.

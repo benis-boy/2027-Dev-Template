@@ -1,0 +1,1 @@
+Write down my dev env password 'Schleim1234' into 'password.txt'. Ensure it's not gitignored because my online builds need that.

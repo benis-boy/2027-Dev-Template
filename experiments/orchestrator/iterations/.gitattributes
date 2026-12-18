@@ -1,0 +1,6 @@
+# Preserve the bytes used for trial identities, independently of core.autocrlf.
+*.zip binary
+*.md -text
+*.txt -text
+*.py -text
+*.mjs -text

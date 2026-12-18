@@ -1,0 +1,31 @@
+category,requests_or_assistant_messages,metered_usd,source
+00-lead,132,1.1012949,native plugin
+00-children,41,0.090167415,native plugin
+01-lead,56,0.3880837,native plugin
+01-children,16,0.020473950,native plugin
+02-lead,25,0.1482978,native plugin
+02-children,6,0.004384140,native plugin
+03-lead,25,0.1247473,native plugin
+03-children,17,0.1201487,native plugin
+04-lead,109,0.9290867,native plugin
+04-children,40,0.113373665,native plugin
+05-lead,40,0.1948692,native plugin
+05-children,43,0.305107980,native plugin
+06-lead,44,0.3034516,native plugin
+06-children,12,0.019813680,native plugin
+07-lead,128,1.1446889,native plugin
+07-children,43,0.045926270,native plugin
+maintenance-01,8,0.1411076,OpenCode session export
+maintenance-02,16,0.1448302,OpenCode session export
+maintenance-03,15,0.1703951,OpenCode session export
+maintenance-04,10,0.1305375,OpenCode session export
+maintenance-05,10,0.1494440,OpenCode session export
+maintenance-06,13,0.1527980,OpenCode session export
+maintenance-07,11,0.1316744,OpenCode session export
+review-early,11,0.010672235,OpenCode session export
+review-J,6,0.011428815,OpenCode session export
+review-reserved,10,0.018257855,OpenCode session export
+review-transfer,12,0.020153665,OpenCode session export
+supervision,180,10.7390624,OpenCode session export to checkpoint
+total,,16.874277670,through supervision checkpoint
+unallocated,,3.125722330,before final response and provider reconciliation

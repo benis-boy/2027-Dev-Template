@@ -1,0 +1,36 @@
+# Private benchmark inputs and operator records (keep local copies intact).
+/experiments/fixture/
+/experiments/orchestrator/shared/AGENTS.md
+/experiments/**/runs/
+/experiments/**/results/
+/experiments/**/private/
+/research/private/
+
+# Local credentials, configuration and tool state
+.env
+.env.*
+!.env.example
+!.env.sample
+*.local
+*.log
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Python and JS dependencies, caches and generated reports
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+node_modules/
+coverage/
+playwright-report/
+test-results/

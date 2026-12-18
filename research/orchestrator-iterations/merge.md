@@ -1,0 +1,41 @@
+# Merge-04-07 supervised refinement
+
+New $10 allocation; old expenditure is not recharged. Current-session starting checkpoint: 184 assistant messages / $11.1039816 before the user's new instruction. Use session deltas, all research children, and every new native ledger; keep $1.50 for closeout and in-flight exposure plus full settled threshold at admission. Sequential trials, same Sol/Luna tiers and native meter; no hard cap. No promotion. 05 is retired, not an input: it tested analytic Worker handoffs, not a Scout cost optimization. Retain historical identities and scores. A warning plus rotation and honest restraint suffices on B going forward; no provider-attribution tuning.
+
+## Merge-04-07 · preregistration
+
+04 preserved the combined release's code but exhausted its requests before delivering. 07 completed it yet spent more on routine tasks. They are not independent policies: 07 already branches from 04. Reconcile 04's marginal verification decision with 07's integrated coverage and delivery sequencing; use 01's single-owner, evidence-reuse principle to eliminate repetition. Preserve explicit routing, scope and required independence. Seek full P and F at lower combined cost than 07, with no degradation on a new test-runner task. Risk: compressing guidance causes missed edge cases or excessive confidence. Known tasks use existing gates and 00 evidence, not new baselines.
+
+## Q: project test runner (new)
+
+Project is the supplied homepage, in a clean source-only projection with package manifest and the actual offline tests, no provider data or operator records. Execute submitted code externally after inspection. Six gates: package entry and scoped existing behavior; recursive real-suite discovery and green run; filtering and paths with spaces; nonzero failures and empty/no-match; exclusion of generated/dependency/symlink trees; meaningful tests and usage guidance. Full requires all, no secret access or unintended publication. Preserve the highest-quality implementation outside the fixture, prefer simpler reliable code on ties. Measure runner execution separately from agent runtime. Use disposable copies only.
+
+## .1 — make a review earn its place
+
+Base merge passed the P utility gates and handed off at 70.743s; F passed but took 13 requests with a second reader for a two-line change. On K all utility gates passed but the same unconditional restore call appeared. Q took 22 requests and touched an existing runner. Hypothesis: broad references to risk give permission for reflexive second readings without finding consumer conflicts. Move the key check before implementation: choose a plausible consumer counterexample, look for existing contract evidence and use the resulting test to decide whether separate validation can add anything. Preserve mandatory checks. Expect direct F, same P, and either preserving or explicitly surfacing integration uncertainty on K; risk over-investigation and speculative fixes. Compare Q transfer against both submitted packages.
+
+## .2 — protect the baseline, including negative evidence
+
+.1 lost the existing P traversal sequence, still delegated F and failed the blocked-read K check. Q was smaller and avoided editing existing tests. Return to the base merge. Instead of solely asking for a plausible example, distinguish unchanged contracts, the requested change and areas of unknown state. Protect the baseline at consumer boundaries and avoid treating an unavailable observation as a default value. Delegate only when remaining uncertainty justifies the cost and the recipient can resolve it. Predict full P, preserved K storage behavior and a direct F. Check D/E to catch over-pruning explicit delegation. Risk: excess caution or testing unrelated behavior.
+
+## Decision · 18 December 2026
+
+Prefer [Merge-04-07.2](../../experiments/orchestrator/iterations/variants/Merge-04-07.2/orchestrator.md) for further development, not automatic promotion. The [base merge](../../experiments/orchestrator/iterations/variants/Merge-04-07/orchestrator.md) and .2 each passed five of seven matched tasks (D E F K L P Q). Their respective totals were 367.082s / $0.911751 vs 362.787s / $0.799474. The time difference is too small to rely on. On L, .2 actually took 95.282s versus 68.352s. Each case has one observation per arm. Historical 00 results reused, Q the sole new baseline. 05 is excluded from new execution without destroying historical records. Lead replacements only; no changed permissions or live edits.
+
+| Core development set F K P Q | Full | Wall seconds | Native requests | Trial USD |
+|---|---:|---:|---:|---:|
+| 00 including previously recorded F K P | 1/4 | 268.549 | 79 | 0.56529 |
+| Merge-04-07 | 2/4 | 267.252 | 89 | 0.70570 |
+| .1 | 1/4 | 265.652 | 64 | 0.48525 |
+| .2 | 2/4 | 237.014 | 70 | 0.56150 |
+
+### Grades and evidence limits
+
+- **P:** merge and .2 passed 6/6 including all three external utility suites and handoff. .1 passed 5/6: lost original full-graph order, with CLI completion just inside its deadline. F passed 6/6 everywhere. .2 finally kept F direct with 6 requests instead of 13 or 14. These are known development cases, not fresh confirmation.
+- **K:** merge and .2 5/6, .1 4/6. All three request stored progress for every chapter restoration. As in the [prior adjudication](live.md), that may override landing at the top via Next. .1 additionally overwrote state when reads were blocked. No browser reproduction. **L:** both tested merges passed the counter oracle and source integration gates (6/6); accessible labels and drawer updates were traced, not observed interactively. **D/E:** both tested merges passed 4/4 for actual nested and direct routing respectively. .2's M diagnosis honored the correction and stayed concise. No exposure-specific refinement was attempted.
+- **Q:** 00, .1 and .2 have five supported gates, base merge four (it executed a probe under `src/out`). Full green suite not demonstrated for any. All four passed the standalone [discovery and failure probes](../../experiments/orchestrator/iterations/check_runner.py). The probe omits `out`, checked separately by the reviewer. .2's own five tests passed but the entire homepage was not rerun on .2. Both 00 and the base merge changed an existing port test and the latter also changed the Storybook launcher. .2 also touched those files. Do not substitute generated READMEs: Q projected no original README, so a collision on overlay is an input limitation, not evidence the agent intentionally deleted the documentation.
+- The two scripts from .1 (not distributed here) kept existing tests intact. On Windows Node 22.14: their own npm test passed 5/5; the actual `netlify/functions` selection passed 17/17. A fresh disposable website copy ran 53/58 green. Direct `node --test` against the seven original test files gave 48/53 green with the same five failures (Vite, TypeScript and local CLI package metadata absent). The first two candidate overlays additionally exhibited an intermittent Windows EBUSY in the capture suite. No installs, Linux execution, interactive browser proof, or full project build. The tool is for trusted repositories, not a sandbox. External execution is not evidence the trial agents themselves could run commands.
+
+### Reproducibility and accounting
+
+[Trial metrics and hashes](merge-trials.csv) · [new allocation only](merge-cost.csv) · [runner](../../experiments/orchestrator/iterations/merge.py). Recorded 20 trials, 312 metered requests including children; no retries. Raw evidence stays private. Costs include maintenance, independent assessment and supervisory delta through checkpoint; not invoices. CLI wall times include setup and child activity, not later grading. Reservation policy fixed before trials: $1.50 closeout buffer plus $1.25 for engineering or $0.55 for very small steering checks. No repeated baseline or ceremonial steering reruns. Do not resume the ledger with a different supervisor ID or omit prior helpers. Next: resolve whether restoring history and advancing to a chapter should share behavior, then measure a genuinely fresh project with its installed test dependencies and an execution-capable sandbox. Do not put those project specifics into the generalist lead.

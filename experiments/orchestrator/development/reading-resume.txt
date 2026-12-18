@@ -1,0 +1,7 @@
+I keep mixing up the saved chapter, the address bar and the scroll position in this library. I need a maintainer's decision table, not a patch. In the real app, what wins in each case?
+
+1. My saved chapter for a book is B but I open a valid reader URL for chapter A of that book. Compare that with opening the book from its Home tile. When can the stored chapter actually change?
+2. I return to chapter A with both a matching history scroll record and a saved local scroll record. What makes each eligible and which wins? What if the viewport or chapter height changed? Explain how a stale record for chapter B is kept out, including what happens when I use deliberate Next Chapter instead of Back.
+3. Two chapter loads overlap and the older request finishes last, either successfully or with an error. What prevents an old result from replacing newer content or progress? Is that the same mechanism that protects scroll restoration?
+
+Use source citations for the actual handoffs between components, distinguish what the regression tests assert from what you infer, and flag any exception to the premise. Limit the answer to 650 words. Source only: no changes, browser, builds, services or network.

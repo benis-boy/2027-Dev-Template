@@ -1,0 +1,13 @@
+category,assistant_messages,metered_usd,source
+maintenance-01,8,0.1411076,OpenCode session export
+maintenance-02,16,0.1448302,OpenCode session export
+maintenance-03,15,0.1703951,OpenCode session export
+maintenance-04,10,0.1305375,OpenCode session export
+maintenance-05,10,0.1494440,OpenCode session export
+maintenance-06,13,0.1527980,OpenCode session export
+maintenance-07,11,0.1316744,OpenCode session export
+review-early,11,0.010672235,OpenCode session export
+review-J,6,0.011428815,OpenCode session export
+review-reserved,10,0.018257855,OpenCode session export
+review-transfer,12,0.020153665,OpenCode session export
+supervision,180,10.7390624,OpenCode session export to checkpoint
